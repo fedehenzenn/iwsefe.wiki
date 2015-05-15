@@ -4,6 +4,6 @@ Modelo de datos de contenido:
 
 
 Flujos de estados de contenidos y flujo de administracion de contenido:
-![](http://s14.postimg.org/j76j81j6p/diagrama_de_estados_de_review.jpg)
+![](http://s10.postimg.org/43eflr8hl/687474703a2f2f7331342e706f7374696d672e6f72672f6a.jpg)
 
-![](http://s29.postimg.org/3u835sprb/diagrama_de_paginas_contenido.jpg)
+![](http://s1.postimg.org/huz74gnhb/687474703a2f2f7332392e706f7374696d672e6f72672f33.jpg)
