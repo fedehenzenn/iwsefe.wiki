@@ -120,33 +120,33 @@ El sitio web estará dirigido a personas jóvenes (de entre 15 a 30 años de eda
 Escenarios de uso tipicos:
 Un usuario desea encontrar el review de un juego especifico (tiene el nombre del juego):
 ----------
-1. Ingresa a nuestro sitio.
-2. Utiliza el buscador de la barra superior, ingresando el nombre del juego.
-3. Se le muestra un listado review, que puede ordenar (por puntuacion, por orden alfabetico, etc).
-4. Ingresa al review que desea y lo lee. De aqui pueden surgir 5 posibilidades (que regrese para buscar otro review, que se registre en la pagina y comente o puntue el review, que se registre en la pagina y realize su propio review, o que no vuelva a entrar en la pagina, o cualquier convinacion de las opciones anteriores).
+	1. Ingresa a nuestro sitio.
+	2. Utiliza el buscador de la barra superior, ingresando el nombre del juego.
+	3. Se le muestra un listado review, que puede ordenar (por puntuacion, por orden alfabetico, etc).
+	4. Ingresa al review que desea y lo lee. De aqui pueden surgir 5 posibilidades (que regrese para buscar otro review, que se registre en la pagina y comente o puntue el review, que se registre en la pagina y realize su propio review, o que no vuelva a entrar en la pagina, o cualquier convinacion de las opciones anteriores).
 ----------
 
 Un usuario quiere realizar el review de un juego que termino:
 ----------
-1. Ingresa a nuestro sitio.
-2. Crea su cuenta o inicia sesion (dependiendo de si ya posee cuenta o no).
-3. Ingresa a la seccion, Crea tu review.
-4. Redacta su review y lo cuelga en la web.
-5. Espera que comenten en el mismo y que lo puntuen.
+	1. Ingresa a nuestro sitio.
+	2. Crea su cuenta o inicia sesion (dependiendo de si ya posee cuenta o no).
+	3. Ingresa a la seccion, Crea tu review.
+	4. Redacta su review y lo cuelga en la web.
+	5. Espera que comenten en el mismo y que lo puntuen.
 ----------
 
 Un usuario desea encontrar el review de un juego especifico (tiene el nombre del usuario):
 ----------
-1. Ingresa a nuestro sitio.
-2. Utiliza el buscador de la barra superior, ingresando el nombre del usuario.
-3. Se le muestra un listado review que realizo el usuario propuesto, que puede ordenar (por puntuacion, por orden alfabetico, etc).
-4. Ingresa al review que desea y lo lee. De aqui pueden surgir 5 posibilidades (que regrese para buscar otro review, que se registre en la pagina y comente o puntue el review, que se registre en la pagina y realize su propio review, o que no vuelva a entrar en la pagina, o cualquier convinacion de las opciones anteriores).
+	1. Ingresa a nuestro sitio.
+	2. Utiliza el buscador de la barra superior, ingresando el nombre del usuario.
+	3. Se le muestra un listado review que realizo el usuario propuesto, que puede ordenar (por puntuacion, por orden alfabetico, etc).
+	4. Ingresa al review que desea y lo lee. De aqui pueden surgir 5 posibilidades (que regrese para buscar otro review, que se registre en la pagina y comente o puntue el review, que se registre en la pagina y realize su propio review, o que no vuelva a entrar en la pagina, o cualquier convinacion de las opciones anteriores).
 ----------
 
 Se podrá interactuar con el sitio, realizando búsquedas a través de su barra de búsqueda, ya se por nombre de videojuego, categoría, puntuación o usuario, esta opción estará habilitada para cualquier usuario.
 Luego se podrán ver los reviews mas relevantes, ordenados por puntuaciones otorgadas por los usuarios y un tiempo de antigüedad. Ademas se tendrá la posibilidad de ver los últimos reviews creados en el sitio.
 Ademas los usuarios activos, tendrán la posibilidad de generar contenido a través de un editor de reviews, en el que podrán realizar una descripción con sus propias palabras de su experiencia en un juego puntual y podrán agregar imágenes y videos para detallar mas su review. Luego deberá ubicar su review dependiendo de la categoría (mmorpg, fps, rpg, deportes, etc).
-Los usuarios registrados tendrán tambien la posibilidad de puntuar los reviews según sus gustos y ademas debatir sobre los reviews creados, tanto los propios como los de otros usuarios. Los usuarios del sitio tendrán como expectativas las siguientes:
+	Los usuarios registrados tendrán tambien la posibilidad de puntuar los reviews según sus gustos y ademas debatir sobre los reviews creados, tanto los propios como los de otros usuarios. Los usuarios del sitio tendrán como expectativas las siguientes:
 ----------
 	Review variados de todas las categorías y años, con buen contenido.
 	Información bien organizada.
