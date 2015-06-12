@@ -117,20 +117,24 @@ El sitio estará ambientado para dos clases de usuarios:
 El sitio web estará dirigido a personas jóvenes (de entre 15 a 30 años de edad) que utilicen videojuegos y tengas ganas de aportas sus experiencias a través de reviews.
 
 Perfil de usuarios tipicos:
+----------
 Nombre: Tito Juan
 Ciudad: Capital Federal
 Perfil de steam: Titoneitor
 Juegos favoritos: Call of duty advance warfare, Call of duty ghost.
 Juegos mas odiados: Battlefield 3, FIFA 2015
 Edad: 17
+----------
 Entro a nuestra pagina gracias a comentarios realizados en Facebook de otros usuarios en un grupo gamer, busca realizar reviews de sus juegos favoritos como Call of duty advance warfare. A su vez tambien le interesa leer otros reviews para encontrar otros juegos que no sean de la saga Call of duty, antes de probarlos, leer y decidir que buscar. Utiliza mucho el buscardor de nuestra pagina y le encanta comentar en la seccion de juegos FPS.
 
+----------
 Nombre: Maria Sertini
 Ciudad: Cordoba
 Perfil de steam: -
 Juegos favoritos: Candy crush, Social pet.
 Juegos mas odiados: -
 Edad: 12
+----------
 Entro a nuestra pagina, ya que algunas amigas que juegan candy crush se la recomendaron para que vea los review de algunos juegos nuevos de Facebook, ademas en los comentarios muchos decian estrategias para conseguir mejores puntuaciones en dichos juegos. Por otra parte no le presta mucha atencion a los demas juegos, ya que solamente utiliza los juegos de Facebook.
 
 ### Escenarios de uso ###
